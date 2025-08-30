@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile banking</title>
+    <!-- daisyUI link -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!-- tailwind css link imported -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="h-[100vh] flex flex-col justify-center items-center bg-[#F4F5F7]">
+
+
+    <div class="h-[130px] w-[280px] bg-[url('img/bg.png')] bg-cover flex flex-col justify-center items-center">
+        <img src="img/Group.png" alt="">
+    </div>
+    <form class="bg-white p-8 ">
+        <div>
+            <label for="" class="font-semibold">Mobile Number</label><br>
+            <input type="tel" placeholder="enter your number"
+                class="bg-[#F4F5F7] p-3 rounded-3xl my-4 -ml-3 border-none" id="mobile-number">
+        </div>
+        <div>
+            <label for="" class="font-semibold">4 Digit pin</label><br>
+            <input type="tel" placeholder="enter 4 digit pin"
+                class="bg-[#F4F5F7] p-3 rounded-3xl mt-3 -ml-3 border-none" id="pin-number">
+        </div>
+        <button class="btn btn-primary mt-3 w-full rounded-3xl" id="submit-button">Login
+        </button>
+    </form>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
