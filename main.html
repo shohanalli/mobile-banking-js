@@ -27,8 +27,8 @@
                 </div>
             </div>
             <div>
-                <button class="btn btn-active text-[#08080880]"><i
-                        class="fa-solid fa-arrow-up-from-bracket rotate-[-90deg] text-[#08080880]"></i>Default
+                <button class="btn btn-active text-[#08080880]" id="log-out"><i
+                        class="fa-solid fa-arrow-up-from-bracket rotate-[-90deg] text-[#08080880]"></i>Log Out
                 </button>
             </div>
         </div>
@@ -40,73 +40,211 @@
         </div>
 
         <div class="grid grid-cols-3 gap-3">
-            <div class="text-center border border-gray-300 p-3 rounded-lg">
+            <div id="add-money-form-button"
+                class="toggle-button-active text-center border border-gray-300 p-3 rounded-lg cursor-pointer">
                 <img src="img/wallet1.png" alt="" class="mx-auto h-8 w-8 ">
                 <p class="p-1 text-slate-500">Add money</p>
-             </div> <!--add money card -->
-            <div class="text-center border border-gray-300 p-3 rounded-lg">
+            </div> <!--add money card -->
+            <div id="cash-out-form-button"
+                class="toggle-button-active text-center border border-gray-300 p-3 rounded-lg cursor-pointer">
                 <img src="img/send1.png" alt="" class="mx-auto h-8 w-8 ">
                 <p class="p-1 text-slate-500">Cash Out</p>
             </div>
-            <div class="text-center border border-gray-300 p-3 rounded-lg">
+            <div id="transfer-money-button"
+                class="toggle-button-active text-center border border-gray-300 p-3 rounded-lg cursor-pointer">
                 <img src="img/money1.png" alt="" class="mx-auto h-8 w-8 ">
                 <p class="p-1 text-slate-500">Transfer Money</p>
             </div>
-            <div class="text-center border border-gray-300 p-3 rounded-lg">
+            <div id="bonus-button"
+                class="toggle-button-active text-center border border-gray-300 p-3 rounded-lg cursor-pointer">
                 <img src="img/bonus1.png" alt="" class="mx-auto h-8 w-8 ">
                 <p class="p-1 text-slate-500">Get Bonus</p>
             </div>
-            <div class="text-center border border-gray-300 p-3 rounded-lg">
+            <div id="pay-bill-button"
+                class="toggle-button-active text-center border border-gray-300 p-3 rounded-lg cursor-pointer">
                 <img src="img/purse1.png" alt="" class="mx-auto h-8 w-8 ">
                 <p class="p-1 text-slate-500">Pay Bill</p>
             </div>
-            <div class="text-center border border-gray-300 p-3 rounded-lg">
+            <div id="transaction-button"
+                class="toggle-button-active text-center border border-gray-300 p-3 rounded-lg cursor-pointer">
                 <img src="img/transaction1.png" alt="" class="mx-auto h-8 w-8 ">
                 <p class="p-1 text-slate-500">Transactions</p>
             </div>
         </div>
     </div>
-
+     <div class="max-w-lg mx-auto p-3">
+        <h1>Properly complete Add money, Cash Out, Transactions section </h1>
+    </div>
+    
     <!-- form section design -->
     <div class="max-w-lg mx-auto p-3">
-        <h1 class="font-semibold text-lg py-4">Add Money</h1>
-      <form id="add-money-form" class="bg-white px-8 py-5 rounded-2xl">
-        <div><!-- select-bank div -->
-            <label for="" class="font-semibold text-base ">Select A Bank
-            </label><br>            
-            <select id="select-bank" class="select w-full">
-                <option disabled selected class=" ">Select Bank</option>
-                <option>Pubali Bank</option>
-                <option>Sonali Bank</option>
-                <option>Rupali Bank</option>
-            </select>
-        </div><br>
-        <div><!--  Account Number div -->
-            <label for="" class="font-semibold text-base">Bank Account Number
-            </label><br>
-            <input id="account-number" type="tel" placeholder="Enter 11 digit account number"
-                class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+        <!-- add money form -->
+        <div class="toggleElement" id="add-money-form-parent">
+            <h1 class="font-semibold text-lg py-4">Add Money</h1>
+            <form id="add-money-form" class="bg-white px-8 py-5 rounded-2xl">
+                <div><!-- select-bank div -->
+                    <label for="" class="font-semibold text-base ">Select A Bank
+                    </label><br>
+                    <select id="select-bank" class="select w-full">
+                        <option disabled selected class=" ">Select Bank</option>
+                        <option>Pubali Bank</option>
+                        <option>Sonali Bank</option>
+                        <option>Rupali Bank</option>
+                    </select>
+                </div><br>
+                <div><!--  Account Number div -->
+                    <label for="" class="font-semibold text-base">Bank Account Number
+                    </label><br>
+                    <input id="account-number" type="tel" placeholder="Enter 10 digit account number"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <div> <!--  add amount div -->
+                    <label for="" class="font-semibold text-base">Amount to Add
+                    </label><br>
+                    <input id="add-amount" type="tel" placeholder="Add Amount to withdraw"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <div><!--  pin-number div -->
+                    <label for="" class="font-semibold text-base">Pin Number
+                    </label><br>
+                    <input id="pin-number" type="tel" placeholder="Enter 4 digit pin number"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <button id="add-money-button" class="btn btn-primary mt-3 w-full rounded-3xl">Add Money
+                </button>
+            </form>
         </div>
-        <div> <!--  add amount div -->
-            <label for="" class="font-semibold text-base">Amount to Add
-            </label><br>
-            <input id="add-amount" type="tel" placeholder="Add Amount to withdraw"
-                class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+        <!-- add money form stop -->
+
+        <!-- cash out form design -->
+        <div class="toggleElement" id="cash-out-form-parent" style="display: none;">
+            <h1 class="font-semibold text-lg py-4">Cash Out</h1>
+            <form id="cash-out-form" class="bg-white px-8 py-5 rounded-2xl">
+                <div><!--  Account Number div -->
+                    <label for="" class="font-semibold text-base">Agent Number
+                    </label><br>
+                    <input id="agent-number" type="tel" placeholder="Enter 10 digit number"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <div> <!--  Withdrow amount div -->
+                    <label for="" class="font-semibold text-base">Amount
+                    </label><br>
+                    <input id="withdrow-amount" type="tel" placeholder="Enter amount to withdraw"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <div><!--  cash-out-pin-number div -->
+                    <label for="" class="font-semibold text-base">Pin Number
+                    </label><br>
+                    <input id="cash-out-pin-number" type="tel" placeholder="Enter 4 digit pin number"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <button id="withdrow-button" class="btn btn-primary mt-3 w-full rounded-3xl">Cash Out
+                </button>
+            </form>
         </div>
-        <div><!--  pin-number div -->
-            <label for="" class="font-semibold text-base">Pin Number
-            </label><br>
-            <input id="pin-number" type="tel" placeholder="Enter 4 digit pin number"
-                class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+        <!-- cash out form design stop-->
+
+        <!-- transfer money form design start-->
+        <div class="toggleElement" id="transfer-money-form-parent" style="display: none;">
+            <h1 class="font-semibold text-lg py-4">Transfer Money</h1>
+            <form id="transfer-money-form" class="bg-white px-8 py-5 rounded-2xl">
+                <div><!--  Account Number div -->
+                    <label for="" class="font-semibold text-base">User Account Number
+                    </label><br>
+                    <input id="" type="tel" placeholder="Enter 10 digit number"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <div> <!--  transfer amount div -->
+                    <label for="" class="font-semibold text-base">Amount
+                    </label><br>
+                    <input id="" type="tel" placeholder="Enter amount to transfer"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <div><!--  transfer-money-pin-number div -->
+                    <label for="" class="font-semibold text-base">Pin Number
+                    </label><br>
+                    <input id="" type="tel" placeholder="Enter 4 digit pin number"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <button id="transfer-button" class="btn btn-primary mt-3 w-full rounded-3xl">Send Now
+                </button>
+            </form>
         </div>
-        <button id="add-money-button" class="btn btn-primary mt-3 w-full rounded-3xl">Add Money 
-        </button>       
-    </form>
-    </div>
+        <!--transfer money form design stop-->
+        <!-- Get Bonus-form design start-->
+        <div class="toggleElement" id="get-Bonus-form-parent" style="display: none;">
+            <h1 class="font-semibold text-lg py-4">Get Bonus</h1>
+            <form id="get-Bonus-form" class="bg-white px-8 py-5 rounded-2xl">
+                <div>
+                    <label for="" class="font-semibold text-base">Enter Bonus Coupon
+                    </label><br>
+                    <input id="" type="tel" placeholder="Enter your coupon"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <button id="get-Bonus-button" class="btn btn-primary mt-3 w-full rounded-3xl">Get Bonus
+                </button>
+            </form>
+        </div>
+        <!--Get Bonus form design stop-->
+        <!-- Pay Bill form design start-->
+        <div class="toggleElement" id="pay-bill-form-parent" style="display: none;">
+            <h1 class="font-semibold text-lg py-4">Pay Bill</h1>
+            <form id="pay-bill-form" class="bg-white px-8 py-5 rounded-2xl">
+                <div>
+                    <label for="" class="font-semibold text-base ">Select A Bank
+                    </label><br>
+                    <select id="" class="select w-full">
+                        <option disabled selected class=" ">Select Bank</option>
+                        <option>Pubali Bank</option>
+                        <option>Sonali Bank</option>
+                        <option>Rupali Bank</option>
+                    </select>
+                </div><br>
+                <div>
+                    <label for="" class="font-semibold text-base">Enter account number
+                    </label><br>
+                    <input id="" type="tel" placeholder="Enter account number"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <div>
+                    <label for="" class="font-semibold text-base">Amount to Pay
+                    </label><br>
+                    <input id="" type="tel" placeholder="Add Amount to pay"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <div>
+                    <label for="" class="font-semibold text-base">Pin Number
+                    </label><br>
+                    <input id="" type="tel" placeholder="Enter 4 digit pin number"
+                        class="bg-[#F4F5F7] p-3 rounded-3xl my-2 -ml-2 border-none w-full">
+                </div>
+                <button id="pay-bill-button" class="btn btn-primary mt-3 w-full rounded-3xl">Pay Now
+                </button>
+            </form>
+        </div>
+        <!--pay-bill form design stop-->
+
+        <!-- transation design start -->
+        <div class="toggleElement hidden" id="transaction-parent">
+            <div class="flex justify-between items-center">
+                <h1 class="font-semibold text-lg py-4">transaction History</h1>
+                <p>view All</p>
+            </div>
+            <div id="transaction-container">
+
+            </div>
+        </div>
+        <!-- transation design stop-->
 
 
 
-    <script src="js/main.js"></script>
+    </div><!-- all form div -->
+
+
+
+    <!-- <script src="js/main.js"></script> -->
+    <!-- <script src="js/toggle.js"></script> -->
+    <script src="js/reusable.js"></script>
 </body>
 
 </html>
